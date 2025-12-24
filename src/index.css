@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(234, 171, 0);
+    margin-bottom: 10px;
+}
+
+.glow-on-hover {
+  background-color: #e7e7e7;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); 
+  transition: box-shadow 0.3s ease-in-out, transform 0.2s ease-in-out; 
+}
+
+.glow-on-hover:hover {
+  box-shadow: 
+    0 0 15px rgba(0, 123, 255, 0.8), 
+    0 0 30px rgba(0, 123, 255, 0.6), 
+    0 0 45px rgba(0, 123, 255, 0.4); 
+  transform: scale(1.05);
+}
